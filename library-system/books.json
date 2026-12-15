@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Əli və Nino",
+        "author": "Qurban Səid",
+        "year": 1937,
+        "isbn": "111"
+    },
+    {
+        "title": "Dəli Kür",
+        "author": "İsmayıl Şıxlı",
+        "year": 1968,
+        "isbn": "222"
+    },
+    {
+        "title": "Xəmsə",
+        "author": "Nizami Gəncəvi",
+        "year": 1197,
+        "isbn": "333"
+    },
+    {
+        "title": "1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "isbn": "444"
+    },
+    {
+        "title": "Balaca Şahzadə",
+        "author": "Antoine de Saint-Exupéry",
+        "year": 1943,
+        "isbn": "555"
+    }
+]
